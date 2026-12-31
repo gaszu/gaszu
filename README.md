@@ -6,7 +6,7 @@ Zajmuję się elektroniką, automatyką i systemami IT. Tworzę i rozwijam rozwi
 
 ## Projekty
 
-- **[Deye EMS](https://github.com/gaszu/deye-ems)** — lokalne zarządzanie energią, pracą falownika Deye i magazynu w Home Assistant. [Najnowsza wersja 5.2.0](https://github.com/gaszu/deye-ems/releases/tag/v5.2.0).
+- **[Deye EMS](https://github.com/gaszu/deye-ems)** — lokalne zarządzanie energią, pracą falownika Deye i magazynu w Home Assistant. [Najnowsza wersja 5.2.1](https://github.com/gaszu/deye-ems/releases/tag/v5.2.1).
 - **[PC Kaisai](https://github.com/gaszu/pc-kaisai-ha)** — wybór źródła ogrzewania między pompą ciepła Kaisai a kotłem Bosch z CT200.
 - **[JK-BMS MQTT Bridge](https://github.com/gaszu/jk-bms-mqtt-bridge)** — pasywny odczyt danych z BMS przez RS485/TCP i przekazywanie ich do Home Assistant.
 - **[GASZU RS485 MQTT Bridge](https://github.com/gaszu/jk-bms-rs485-mqtt-bridge)** — eksperymentalny mostek ESPHome dla JK-BMS, pracujący bez przejmowania magistrali od YamBMS.
